@@ -1,0 +1,12 @@
+[
+  {
+    "nombre": "Correo personal",
+    "atajo": ";gmail",
+    "reemplazo": "ejemplo@gmail.com"
+  },
+  {
+    "nombre": "Saludo rápido",
+    "atajo": ";hola",
+    "reemplazo": "Hola, ¿cómo estás? Te escribo por..."
+  }
+]
